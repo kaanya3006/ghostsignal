@@ -7,7 +7,6 @@ GhostSignal is a privacy-focused emergency communication Progressive Web Applica
 The project explores an alternative approach to communication when conventional internet-dependent messaging services may not be available or reliable. Instead of relying on a conventional messaging server for message delivery, GhostSignal uses QR codes as a physical bridge between devices, combined with cryptographic identity verification, encrypted messaging and local data storage.
 
 The goal is simple: **make private, identity-verified communication possible through a simple QR-based workflow.**
-
 ---
 
 ## The Problem
