@@ -335,8 +335,8 @@ These results reflect the previous tested implementation. The latest changes sho
 
 ## Contributors
 
-- **Kaanya Sharma** — Frontend development, application integration and project development.
-- **[Friend's Full Name]** — Cryptographic backend and messaging implementation.
+- **Udisha Srivastava** — Frontend development, application integration and project development.
+- **Kaanya** — Cryptographic backend and messaging implementation.
 
 ---
 
